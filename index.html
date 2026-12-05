@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#f5f3ff">
+  <title>Pomodoro Focus Timer</title>
+  <link rel="stylesheet" href="style.css">
+  <script src="app.js" defer></script>
+</head>
+<body>
+  <main class="timer-card" aria-labelledby="app-title">
+    <p class="eyebrow">MAKE SPACE TO FOCUS</p>
+    <h1 id="app-title">Pomodoro Timer</h1>
+
+    <p class="mode-label" id="mode-label" aria-live="polite">Focus</p>
+
+    <div
+      class="timer-display"
+      id="timer-display"
+      role="timer"
+      aria-label="25 minutes 0 seconds remaining"
+    >
+      25:00
+    </div>
+
+    <div class="controls">
+      <button class="button button-primary" id="start-pause" type="button">
+        Start
+      </button>
+      <button class="button button-secondary" id="reset" type="button">
+        Reset
+      </button>
+    </div>
+
+    <p class="session-count">
+      Completed focus sessions:
+      <span id="session-count" aria-live="polite">0</span>
+    </p>
+  </main>
+</body>
+</html>
