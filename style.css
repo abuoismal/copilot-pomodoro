@@ -1,0 +1,170 @@
+:root {
+  color-scheme: light;
+  font-family: Inter, ui-sans-serif, system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+  color: #24213a;
+  background: #f5f3ff;
+  font-synthesis: none;
+  text-rendering: optimizeLegibility;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+body {
+  min-width: 280px;
+  min-height: 100vh;
+  min-height: 100dvh;
+  margin: 0;
+  display: grid;
+  place-items: center;
+  padding: 24px;
+  background:
+    radial-gradient(ellipse at 50% 0%, #e8e3ff 0, transparent 55%),
+    #f5f3ff;
+}
+
+.timer-card {
+  width: min(100%, 560px);
+  padding: clamp(32px, 8vw, 56px);
+  text-align: center;
+  background: rgba(255, 255, 255, 0.82);
+  border: 1px solid rgba(91, 63, 183, 0.14);
+  border-radius: 32px;
+  box-shadow:
+    0 24px 70px rgba(70, 48, 145, 0.16),
+    0 4px 18px rgba(70, 48, 145, 0.08);
+  backdrop-filter: blur(18px);
+}
+
+.eyebrow {
+  margin: 0 0 12px;
+  color: #6d4bd8;
+  font-size: 0.75rem;
+  font-weight: 800;
+  letter-spacing: 0.18em;
+}
+
+h1 {
+  margin: 0;
+  font-size: clamp(1.7rem, 7vw, 2.2rem);
+  line-height: 1.1;
+  letter-spacing: -0.04em;
+}
+
+.mode-label {
+  width: fit-content;
+  margin: 24px auto 10px;
+  padding: 7px 14px;
+  color: #5b3fb7;
+  background: #ede9ff;
+  border-radius: 999px;
+  font-size: 0.82rem;
+  font-weight: 800;
+  letter-spacing: 0.12em;
+  text-transform: uppercase;
+}
+
+.timer-display {
+  margin: 0 0 30px;
+  font-size: clamp(4.5rem, 22vw, 7.5rem);
+  font-weight: 800;
+  font-variant-numeric: tabular-nums;
+  line-height: 1;
+  letter-spacing: -0.06em;
+}
+
+.controls {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 12px;
+}
+
+.button {
+  min-width: 128px;
+  padding: 13px 24px;
+  border: 0;
+  border-radius: 999px;
+  font: inherit;
+  font-weight: 750;
+  cursor: pointer;
+  transition:
+    transform 160ms ease,
+    box-shadow 160ms ease,
+    background-color 160ms ease;
+}
+
+.button:hover {
+  transform: translateY(-2px);
+}
+
+.button:active {
+  transform: translateY(0);
+}
+
+.button:focus-visible {
+  outline: 3px solid rgba(109, 75, 216, 0.35);
+  outline-offset: 3px;
+}
+
+.button-primary {
+  color: #ffffff;
+  background: #6d4bd8;
+  box-shadow: 0 10px 24px rgba(109, 75, 216, 0.28);
+}
+
+.button-primary:hover {
+  background: #5b3fb7;
+}
+
+.button-secondary {
+  color: #4c3a83;
+  background: #ede9ff;
+}
+
+.button-secondary:hover {
+  background: #e0d7ff;
+}
+
+.session-count {
+  margin: 28px 0 0;
+  color: #69627f;
+  font-size: 0.95rem;
+}
+
+.session-count span {
+  color: #24213a;
+  font-weight: 800;
+  font-variant-numeric: tabular-nums;
+}
+
+@media (max-width: 480px) {
+  body {
+    padding: 16px;
+  }
+
+  .timer-card {
+    border-radius: 24px;
+  }
+
+  .controls {
+    flex-direction: column;
+  }
+
+  .button {
+    width: 100%;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .button {
+    transition: none;
+  }
+
+  .button:hover {
+    transform: none;
+  }
+}
